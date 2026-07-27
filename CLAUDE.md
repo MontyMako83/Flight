@@ -1,24 +1,23 @@
-# gstack (REQUIRED — global install)
+# gstack (global install, gated per-skill)
 
 Use the `/browse` skill from gstack for all web browsing. Never use `mcp__claude-in-chrome__*` tools.
 
-**Before doing ANY work, verify gstack is installed:**
+gstack only gates its own skills — the ones listed below. Project skills (`award-package-builder`, `inbox-triage`, `morning-brief`, `sop-writer`, `weekly-report-generator`) and all other work run regardless of whether gstack is installed.
+
+**Before using a gstack skill, verify gstack is installed:**
 
 ```bash
 test -d ~/.claude/skills/gstack/bin && echo "GSTACK_OK" || echo "GSTACK_MISSING"
 ```
 
-If GSTACK_MISSING: STOP. Do not proceed. Tell the user:
+If GSTACK_MISSING and the task calls for a gstack skill: tell the user gstack needs to be installed first.
 
-> gstack is required for all AI-assisted work in this repo.
-> Install it:
+> Install gstack:
 > ```bash
 > git clone --depth 1 https://github.com/garrytan/gstack.git ~/.claude/skills/gstack
 > cd ~/.claude/skills/gstack && ./setup --team
 > ```
 > Then restart your AI coding tool.
-
-Do not skip skills, ignore gstack errors, or work around missing gstack.
 
 Use `~/.claude/skills/gstack/...` for gstack file paths (the global path).
 
