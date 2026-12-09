@@ -22,7 +22,7 @@ Answer y to add the marketplace, then pick the user scope. From a shell instead:
 
 Desktop app: click + next to the prompt box, then Plugins, Add marketplace with MontyMako83/Flight, then Add plugin.
 
-A user-scope install also loads in the Desktop app's Code tab. The repository is private, so your machine needs a GitHub credential (gh auth login, then gh auth setup-git).
+A user-scope install also loads in the Desktop app's Code tab.
 
 ## Change the rewrite model
 
